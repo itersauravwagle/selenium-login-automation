@@ -1,0 +1,12 @@
+{
+    "valid_user": {
+        "name": "Saurav Wagle",
+        "username": "saurav",
+        "email": "saurav@example.com"
+    },
+    "invalid_user": {
+        "name": "",
+        "username": "",
+        "email": "invalid-email"
+    }
+}
